@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
+    <title>A Website</title>
+    <link rel="icon" type="image/png" href="./images /1682670725593.png">
     <link rel="stylesheet" href="response.css">
     <link rel="stylesheet" href="media-queries.css">
 </head>
@@ -15,23 +16,29 @@
         <div class="container">
             <div class="small-bold-text banner-text">New to Usability Hub: Open and Close cart sorting.</div>
         </div>
-
     </div>
 
     <!-- Navbar -->
     <nav>
         <div class="container main-nav flex">
-            <a href="#" class="company-logo">
+            <a href="/responsive page.html" class="company-logo">
                 <img src="./images /1682670725593.png" alt="company logo">
             </a>
             <div class="nav-links active" id="nav-links">
                 <ul class="flex">
-                    <li><a href="#" class="hover-link">Products</a></li>
-                    <li><a href="#" class="hover-link">Customers</a></li>
-                    <li><a href="#" class="hover-link">Pricing</a></li>
-                    <li><a href="#" class="hover-link">Resources</a></li>
-                    <li><a href="#" class="hover-link secondary-button">Sign in</a></li>
-                    <li><a href="#" class="hover-link primary-button">Sign up</a></li>
+                    <li><a href="/products page.html" class="hover-link">Products</a></li>
+                    <li><a href="/customers page.html" class="hover-link">Customers</a></li>
+                    <li><a href="/pricing page.html" class="hover-link">Pricing</a></li>
+                    <li><a href="/resource page.html" class="hover-link">Resources</a></li>
+                    <div class="btn-container">    
+                        <button id="openSigninBtn" class="hover-link secondary-button">
+                            Sign In
+                        </button>
+                        <div class="divider"></div>
+                        <button id="openSignupBtn" class="hover-link-1 primary-button-1">
+                            Sign Up
+                        </button>
+                    </div>
                 </ul>
             </div>
             <a href="#" class="nav-toggle hover-link" id="nav-toggle">
@@ -40,16 +47,63 @@
         </div>
     </nav>
 
+   <!--Sign In Popup-->
+<div id="signinOverlay" class="overlay">
+    <div class="popup">
+      <h2>Sign In</h2>
+      <form id="signinForm">
+        <label>Email*</label>
+        <input type="email" placeholder="Enter your email" required>
+  
+        <label>Password*</label>
+        <input type="password" placeholder="Enter your password" required>
+
+        <a href="#" id="openForgotBtn" class="forgot-password">Forgot password?</a>
+  
+    <div class="button-row">
+        <button type="submit" class="submit">Sign In</button>
+        <button type="button" id="closeSigninBtn" class="closeBtn">Cancel</button>
+    </div>
+      </form>
+    </div>
+  </div>
+  
+  <!--Sign Up Popup-->
+  <div id="signupOverlay" class="overlay">
+    <div class="popup">
+      <h2>Create Account</h2>
+      <form id="signupForm">
+        <label>Full Name*</label>
+        <input type="text" placeholder="Your Name" required>
+  
+        <label>Email*</label>
+        <input type="email" placeholder="Enter your email" required>
+  
+        <label>Password*</label>
+        <input type="password" placeholder="Enter your password" required>
+  
+        <label>Confirm Password*</label>
+        <input type="password" placeholder="Re-enter password" required>
+
+    <div class="button-row">
+        <button type="submit" class="submit">Sign Up</button>
+        <button type="button" id="closeSignupBtn" class="closeBtn">Cancel</button>
+    </div>
+    </form>
+</div>
+  </div>
+  
+
     <!-- Header-section -->
     <header>
         <div class="container header-section flex">
             <div class="header-left">
                 <h1>Design Confidently</h1>
                 <p>UtilityHub is a remote user research platfrom that take a guesswork out of design decisions by
-                    validating them th real user.</p>
-                <a href="#" class="primary-button get-started-btn">
+                   validating them th real user.</p>
+                <button id="getStartBtn" class="primary-button get-started-btn">
                     Get Started
-                </a>
+                    </button>
             </div>
             <div class="header-right">
                 <img src="./images /main post.png" alt="Hero image">
@@ -68,7 +122,6 @@
                 <img class="logo" src="./images /companylogo3.png" alt="company logo">
                 <img class="logo" src="./images /companylogo4.png" alt="company logo">
                 <img class="logo" src="./images /companylogo5.png" alt="company logo">
-                <img class="logo" src="./images /companylogo2.png" alt="company logo">
             </div>
         </div>
     </section>
@@ -78,44 +131,44 @@
         <div class="container">
             <div class="features-header">
                 <h2>Your user reasearch Swiss Army knife</h2>
-                <a href="#" class="secondary-button">See all features <i class="fa-solid fa-arrow-right"></i></a>
+                <button class="secondary-button-1">See all features <i class="fa-solid fa-arrow-right"></i></button>
             </div>
             <div class="features-area flex">
                 <div class="features-card flex">
                     <img src="./images /sort.png" alt="">
                     <h3>Card Sorting</h3>
                     <p>Discover how people group and lable information.</p>
-                    <a href="#" class="secondary-button">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    <button class="secondary-button-1">Learn more <i class="fa-solid fa-arrow-right"></i></button>
                 </div>
                 <div class="features-card flex">
                     <img src="./images /down-chevron_5255127.png" alt="img">
                     <h3>Prototype test</h3>
                     <p>Discover how people group and lable information.</p>
-                    <a href="#" class="secondary-button">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    <button class="secondary-button-1">Learn more <i class="fa-solid fa-arrow-right"></i></button>
                 </div>
                 <div class="features-card flex">
                     <img src="./images /double-click.png" alt="img">
                     <h3>First click test</h3>
                     <p>Discover how people group and lable information.</p>
-                    <a href="#" class="secondary-button">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    <button class="secondary-button-1">Learn more <i class="fa-solid fa-arrow-right"></i></button>
                 </div>
                 <div class="features-card flex">
                     <img src="./images /ishihara-test.png" alt="img">
                     <h3>Design surveys</h3>
                     <p>Discover how people group and lable information.</p>
-                    <a href="#" class="secondary-button">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    <button class="secondary-button-1">Learn more <i class="fa-solid fa-arrow-right"></i></button>
                 </div>
                 <div class="features-card flex">
                     <img src="./images /checklist.png" alt="img">
                     <h3>Preference test</h3>
                     <p>Discover how people group and lable information.</p>
-                    <a href="#" class="secondary-button">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    <button class="secondary-button-1">Learn more <i class="fa-solid fa-arrow-right"></i></button>
                 </div>
                 <div class="features-card flex">
                     <img src="./images /time-lapse.png" alt="img">
                     <h3>Five second test</h3>
                     <p>Discover how people group and lable information.</p>
-                    <a href="#" class="secondary-button">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    <button class="secondary-button-1">Learn more <i class="fa-solid fa-arrow-right"></i></button>
                 </div>
             </div>
         </div>
@@ -124,7 +177,7 @@
     <section class="big-feature-section">
         <div class="container flex big-feature-container">
             <div class="feature-image">
-                <img src="./images /post 2.png" alt="feature post">
+                <img src="./images /post 2 2.png" alt="feature post">
             </div>
             <div class="feature-desc flex">
                 <h4>Efforless validation for</h4>
@@ -132,7 +185,6 @@
                 <p>Test interface,interaction flow,iconography and more,to help you create intuitive and delightful
                     experiences for your user.</p>
             </div>
-
         </div>
     </section>
     <section class="big-feature-section">
@@ -154,20 +206,20 @@
         <div class="container">
             <div class="examples-header flex">
                 <h2>One platform, endless possibilities</h2>
-                <a href="#" class="secondary-button">See more Examples <i class="fa-solid fa-arrow-right"></i></a>
+                <button id="seeExampleBtn" class="secondary-button-1">See more Examples <i class="fa-solid fa-arrow-right"></i></button>
             </div>
             <div class="example-area flex">
                 <a href="#" class="examples-card">
-                    <h3 class="card-text"> Can user complete a task in my software interface?</h3>
+                    <h3 class="card-text"> Real-world testing improves user interface experience</h3>
                 </a>
                 <a href="#" class="examples-card">
-                    <h3 class="card-text"> Can user complete a task in my software interface?</h3>
+                    <h3 class="card-text"> Evaluate usability in everyday working environments</h3>
                 </a>
                 <a href="#" class="examples-card">
-                    <h3 class="card-text"> Can user complete a task in my software interface?</h3>
+                    <h3 class="card-text"> Test user behavior in modern creative environments</h3>
                 </a>
                 <a href="#" class="examples-card">
-                    <h3 class="card-text"> Can user complete a task in my software interface?</h3>
+                    <h3 class="card-text"> Clear design ensures smooth task completion</h3>
                 </a>
             </div>
         </div>
@@ -178,9 +230,9 @@
         <div class="container flex cta-section-container ">
             <h2>Start testing today</h2>
             <p>Take the guesswork out of design decisions</p>
-            <a href="#" class="primary-button">
+            <button id="getStartBtn" class="primary-button">
                 Get Started
-            </a>
+            </button>
         </div>
     </section>
 
@@ -230,16 +282,8 @@
             <a href="#" class="hover-link"><i class="fa-brands fa-youtube"></i></a>
         </div>
     </div>
-    <script src="https://kit.fontawesome.com/a65380176c.js" crossorigin="anonymous"></script>
 
-    <script>
-        const toggleButton = document.getElementById('nav-toggle');
-        const navlinks = document.getElementById('nav-links');
-
-        toggleButton.addEventListener('click', () => {
-            navlinks.classList.toggle('active');
-        });
-    </script>
+    <script src="script.js"></script>
 </body>
 
 </html>

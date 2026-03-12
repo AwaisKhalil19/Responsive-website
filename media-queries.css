@@ -108,5 +108,8 @@
     .examples-card{
         width: 100%;
     }
+    header{
+        padding: 10px;
+    }
 
 }
